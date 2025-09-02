@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body { background: #f8fafc; }
+
+.month { scroll-margin-top: 72px; }
+
+.header-month-wrap { position: relative; height: 32px; overflow: hidden; }
+.header-month { position:absolute; inset:0; display:flex; align-items:center; justify-content:flex-start; font-weight:600; }
+.header-month.enter { opacity: 0; transform: translateY(12px); }
+.header-month.in { opacity: 1; transform: translateY(0); transition: opacity 240ms ease, transform 240ms ease; }
+
+.day-cell { min-height: 96px; }
+
+.entry-thumb { width: 96px; height: 96px; object-fit: cover; border-radius: 0.75rem; }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display:flex; align-items:center; justify-content:center; z-index: 50; }
